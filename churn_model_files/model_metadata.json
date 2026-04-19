@@ -1,0 +1,14 @@
+{
+    "model_name": "XGBoost",
+    "saved_at": "2026-04-19 11:17:55",
+    "cv_auc_mean": 0.0,
+    "cv_auc_std": 0.0,
+    "test_auc": 0.8463,
+    "test_f1": 0.6215,
+    "best_threshold": 0.5,
+    "n_features": 19,
+    "train_samples": 5634,
+    "test_samples": 1409,
+    "churn_rate": 0.2654,
+    "best_params": {}
+}
